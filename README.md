@@ -96,13 +96,6 @@
 
 </div>
 
-<h2 align="center">Contribution Activity</h2>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mafiatamilan&bg_color=0D1117&color=7DD3FC&line=60A5FA&point=FFFFFF&area=true&area_color=2563EB&hide_border=true&radius=12&custom_title=Contribution%20Timeline" alt="Contribution graph"/>
-
-</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:172554,100:2563EB&height=90&section=footer"/>
 
