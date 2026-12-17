@@ -1,61 +1,51 @@
+<p align="center">
+  <img src="./assets/header.svg" alt="Yogesh — Systems, security and software" width="100%" />
+</p>
 
-<div align="center">
+I like building software close to the operating system — and taking it apart to understand how it works.
 
-# JD / mafiatamilan
+Currently working on native Android execution on Linux, cybersecurity labs, and self-hosted infrastructure. Mostly Rust and Python, on NixOS.
 
-**Systems programming · Cybersecurity · Linux**
+## Projects
 
-India
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mafiatamilan/Bareframe">Bareframe Engine ↗</a></h3>
+      <p>Experimental native Android execution on Linux using kernel interfaces, without a traditional VM backend.</p>
+      <code>Rust</code> <code>Android</code> <code>Linux</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Cyber labs</h3>
+      <p>Isolated security practice environments, challenge infrastructure and CTF tooling.</p>
+      <code>Rust</code> <code>Python</code> <code>Containers</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>Homelab</h3>
+      <p>Self-hosted services, automated workflows and resource-efficient Linux servers.</p>
+      <code>NixOS</code> <code>Podman</code> <code>systemd</code>
+    </td>
+    <td valign="top">
+      <h3>Android experiments</h3>
+      <p>Android system builds, native interfaces and performance experiments.</p>
+      <code>AOSP</code> <code>Kotlin</code> <code>Rust</code>
+    </td>
+  </tr>
+</table>
 
-</div>
+## Toolbox
 
----
+<p>
+  <img src="https://img.shields.io/badge/Rust-18242d?style=flat-square&amp;logo=rust&amp;logoColor=e3e9ed" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-18242d?style=flat-square&amp;logo=python&amp;logoColor=83c9bb" alt="Python" />
+  <img src="https://img.shields.io/badge/Kotlin-18242d?style=flat-square&amp;logo=kotlin&amp;logoColor=b8a5e5" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Bash-18242d?style=flat-square&amp;logo=gnubash&amp;logoColor=83c9bb" alt="Bash" />
+  <img src="https://img.shields.io/badge/NixOS-18242d?style=flat-square&amp;logo=nixos&amp;logoColor=91b7e6" alt="NixOS" />
+  <img src="https://img.shields.io/badge/Podman-18242d?style=flat-square&amp;logo=podman&amp;logoColor=b8a5e5" alt="Podman" />
+  <img src="https://img.shields.io/badge/PostgreSQL-18242d?style=flat-square&amp;logo=postgresql&amp;logoColor=91b7e6" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Neovim-18242d?style=flat-square&amp;logo=neovim&amp;logoColor=83c9bb" alt="Neovim" />
+</p>
 
-I work on Linux systems, Android runtimes, security tooling and
-self-hosted infrastructure.
-
-Most of my current work revolves around Rust, Python and NixOS.
-
-## Selected work
-
-**[Bareframe Engine](https://github.com/mafiatamilan/Bareframe)**  
-An experimental Linux-native Android execution engine built around
-Linux kernel interfaces.
-
-`Rust` · `Android` · `Linux`
-
-**Cybersecurity infrastructure**  
-CTF platforms, isolated lab environments and security automation.
-
-`Rust` · `Python` · `Containers`
-
-**Self-hosted infrastructure**  
-Linux servers, containerized services and automation.
-
-`NixOS` · `Podman` · `Networking`
-
-## Environment
-
-| | |
-| :--- | :--- |
-| OS | NixOS |
-| Languages | Rust, Python, Kotlin, Bash |
-| Desktop | Hyprland |
-| Editor | Neovim |
-| Terminal | Zsh, tmux |
-| Infrastructure | Podman, PostgreSQL, Redis |
-
-## Interests
-
-- Linux internals and systems programming
-- Android runtime architecture
-- Cybersecurity and reverse engineering
-- Virtualization and process isolation
-- Performance optimization
-- Self-hosted software
-
----
-
-<div align="center">
-  <sub>There's always something to rebuild.</sub>
-</div>
+[All repositories ↗](https://github.com/mafiatamilan?tab=repositories) · [Contribution activity ↗](https://github.com/mafiatamilan?tab=overview#year-list-container)
