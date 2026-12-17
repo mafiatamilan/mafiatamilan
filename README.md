@@ -1,51 +1,79 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Yogesh — Systems, security and software" width="100%" />
-</p>
+<div align="center">
 
-I like building software close to the operating system — and taking it apart to understand how it works.
+# YOGESH
 
-Currently working on native Android execution on Linux, cybersecurity labs, and self-hosted infrastructure. Mostly Rust and Python, on NixOS.
+### Cybersecurity • Systems Programming • Linux
 
-## Projects
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2500&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Building+cool+stuff+with+code;Cybersecurity+%7C+Linux+%7C+Automation;Rust+%7C+Python+%7C+NixOS" alt="Typing SVG" />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mafiatamilan/Bareframe">Bareframe Engine ↗</a></h3>
-      <p>Experimental native Android execution on Linux using kernel interfaces, without a traditional VM backend.</p>
-      <code>Rust</code> <code>Android</code> <code>Linux</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Cyber labs</h3>
-      <p>Isolated security practice environments, challenge infrastructure and CTF tooling.</p>
-      <code>Rust</code> <code>Python</code> <code>Containers</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>Homelab</h3>
-      <p>Self-hosted services, automated workflows and resource-efficient Linux servers.</p>
-      <code>NixOS</code> <code>Podman</code> <code>systemd</code>
-    </td>
-    <td valign="top">
-      <h3>Android experiments</h3>
-      <p>Android system builds, native interfaces and performance experiments.</p>
-      <code>AOSP</code> <code>Kotlin</code> <code>Rust</code>
-    </td>
-  </tr>
-</table>
+</div>
 
-## Toolbox
+---
 
-<p>
-  <img src="https://img.shields.io/badge/Rust-18242d?style=flat-square&amp;logo=rust&amp;logoColor=e3e9ed" alt="Rust" />
-  <img src="https://img.shields.io/badge/Python-18242d?style=flat-square&amp;logo=python&amp;logoColor=83c9bb" alt="Python" />
-  <img src="https://img.shields.io/badge/Kotlin-18242d?style=flat-square&amp;logo=kotlin&amp;logoColor=b8a5e5" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Bash-18242d?style=flat-square&amp;logo=gnubash&amp;logoColor=83c9bb" alt="Bash" />
-  <img src="https://img.shields.io/badge/NixOS-18242d?style=flat-square&amp;logo=nixos&amp;logoColor=91b7e6" alt="NixOS" />
-  <img src="https://img.shields.io/badge/Podman-18242d?style=flat-square&amp;logo=podman&amp;logoColor=b8a5e5" alt="Podman" />
-  <img src="https://img.shields.io/badge/PostgreSQL-18242d?style=flat-square&amp;logo=postgresql&amp;logoColor=91b7e6" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Neovim-18242d?style=flat-square&amp;logo=neovim&amp;logoColor=83c9bb" alt="Neovim" />
-</p>
+<div align="center">
 
-[All repositories ↗](https://github.com/mafiatamilan?tab=repositories) · [Contribution activity ↗](https://github.com/mafiatamilan?tab=overview#year-list-container)
+### About Me
+
+`Cybersecurity` • `Linux` • `Automation` • `Systems` • `Backend`
+
+I like building practical things that feel fast, clean and real.  
+Mostly working with **Rust**, **Python**, **Kotlin**, **NixOS** and self-hosted systems.
+
+</div>
+
+---
+
+<div align="center">
+
+### Tech I Use
+
+<img src="https://skillicons.dev/icons?i=rust,python,kotlin,bash,linux,nix,docker,podman,postgres,redis,mongodb,mysql,sqlite,git,github,neovim,vscode,figma,blender,aws,gcp,cloudflare,firebase,fastapi,flask,graphql,vue,html,css,sass,nginx" />
+
+</div>
+
+---
+
+<div align="center">
+
+### GitHub Stats
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mafiatamilan&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mafiatamilan&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+
+</div>
+
+<div align="center">
+
+<img height="170" src="https://streak-stats.demolab.com?user=mafiatamilan&theme=tokyonight&hide_border=true&border_radius=12" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mafiatamilan&theme=tokyo-night&hide_border=true&radius=12" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Connect
+
+<a href="https://github.com/mafiatamilan">
+  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+  
+**Yogesh**
+
+</div>
